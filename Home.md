@@ -6,17 +6,17 @@
 
 ### Algorithm
 
-#### FCFS - First come, first-served
+#### 1. FCFS - First come, first-served
 
 fair but slow.
 
-#### SSF - shortest-seek-fist
+#### 2. SSF - shortest-seek-fist
 
 optimize fcfs but **starvation** 
 
 for a small, fixed number of cylinders
 
-#### Scan
+#### 3. Scan
 
 - going up and down, like elevator
 
@@ -24,7 +24,7 @@ C-Scan
 
 - after reaching the end, reset to first.
 
-#### Look
+#### 4. Look
 
 - reach the furthest request, reverse immediately
 
@@ -32,11 +32,17 @@ C-Look
 
 - after reaching the furthest request, reset to first
 
-#### Hot spot
+### Examples
+
+#### 1. Hot spot
 
 * middle of disk
 * sstf (prevent starvation)
 * idle then reset to hot spot
+
+#### 2. Sequential Access
+
+* prefetch
 
 ## 2. RAID
 
@@ -88,9 +94,19 @@ Block itself
 ### improving performance
 
 - Reduce data copies
-
 - Reduce context switches
 - Reduce interrupt (network card designed for a buffer)
+
+## 5. file sharing
+
+* one copy
+
+  cocurrent updates may obtaining trouble
+
+* multiple copy
+
+  waste storage, not consistent
+
 
 
 
