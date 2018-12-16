@@ -1,17 +1,8 @@
-# Operating System Final Review
-
-
-
 ## 1. Disk Scheduling
-
 ### Algorithm
-
 #### 1. FCFS - First come, first-served
-
 fair but slow.
-
-#### 2. SSF - shortest-seek-fist
-
+#### 2. SSF - shortest-seek-fist>
 optimize fcfs but **starvation** 
 
 for a small, fixed number of cylinders
