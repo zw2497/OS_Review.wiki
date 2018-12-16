@@ -14,6 +14,8 @@ fair but slow.
 
 optimize fcfs but **starvation** 
 
+for a small, fixed number of cylinders
+
 #### Scan
 
 - going up and down, like elevator
@@ -29,6 +31,12 @@ C-Scan
 C-Look
 
 - after reaching the furthest request, reset to first
+
+#### Hot spot
+
+* middle of disk
+* sstf (prevent starvation)
+* idle then reset to hot spot
 
 ## 2. RAID
 
